@@ -271,6 +271,7 @@ export async function getGroups(): Promise<TrainingGroup[]> {
       rawSchedules = Array.isArray(body) ? body : [];
     }
 
+    rawGroups.sort((a, b) => a.name.localeCompare(b.name, 'ru'));
     return rawGroups.map((g, i) => {
       const { min, max } = parseAgeRange(g.ageRange);
       const slots = rawSchedules
