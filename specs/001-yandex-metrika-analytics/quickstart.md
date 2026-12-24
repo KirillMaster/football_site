@@ -55,7 +55,7 @@ dotnet ef database update --project src/backend/src/Arsenal.Infrastructure
 1. Заявка из SC-2 сохранена с `utmSource=test/utmMedium=cpc/utmCampaign=q3` и `ymClientId`.
 2. Проверка в PostgreSQL:
    ```bash
-   docker run --rm postgres:16-alpine psql 'postgresql://gen_user:PASSWORD@188.225.75.81:5432/football' \
+   docker run --rm postgres:16-alpine psql 'postgresql://gen_user:PASSWORD@2.59.41.95:5432/football' \
      -c "SELECT id, utm_source, utm_campaign, ym_client_id FROM \"TryoutRequests\" ORDER BY \"CreatedAt\" DESC LIMIT 1;"
    ```
 3. В админке UTM видны рядом с заявкой (FR-015).

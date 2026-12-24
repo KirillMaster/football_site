@@ -34,7 +34,7 @@ graphify: build/update the knowledge graph BEFORE deep search. `graphify query "
 ## Secrets (`C:\Pet\secrets\secrets.txt`, local, never commit)
 Read it before any infrastructure access.
 - SSH: `ssh root@147.45.229.110` (password from the `ssh root@...` line); `sshpass -p 'PASSWORD' ssh root@147.45.229.110 'COMMAND'`
-- PostgreSQL: `docker run --rm postgres:16-alpine psql 'postgresql://gen_user:PASSWORD@188.225.75.81:5432/football' -c 'SELECT ...'` (password from secrets.txt, `#` -> `%23`)
+- PostgreSQL: `docker run --rm postgres:16-alpine psql 'postgresql://gen_user:PASSWORD@2.59.41.95:5432/football' -c 'SELECT ...'` (password from secrets.txt, `#` -> `%23`)
 - S3: endpoint `https://s3.twcstorage.ru`, bucket/keys from secrets.txt
 - Timeweb panel: login `dd38889`, password from secrets.txt
 - Read via `Read("C:\\Pet\\secrets\\secrets.txt")`.
@@ -42,7 +42,7 @@ Read it before any infrastructure access.
 ## Project
 - Stack: Next.js 15 (App Router, TypeScript) + .NET 9 (DDD, EF Core) + PostgreSQL + Docker + nginx
 - Domain: ФК Арсенал-92, детская футбольная школа, г. Севастополь
-- Server: `147.45.229.110` (root SSH). DB: `postgresql://gen_user@188.225.75.81:5432/football`
+- Server: `147.45.229.110` (root SSH). DB: `postgresql://gen_user@2.59.41.95:5432/football`
 - Deploy: GitHub Actions -> GHCR -> SSH pull -> `docker compose up -d --no-deps nextjs dotnet-api`
 - Nginx: `config/nginx/fcarsenal92.ru.conf` is the file deployed to the server.
 - Admin: `admin@fcarsenal92.ru` (GitHub Secret ADMIN_EMAIL)
