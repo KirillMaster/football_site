@@ -7,6 +7,10 @@ node_modules/
 .next/
 out/
 
+# Local media/scratch
+_media_work/
+verify-*.png
+
 # .NET
 bin/
 obj/
